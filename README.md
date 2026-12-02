@@ -2,7 +2,7 @@
 
 <h3>İsmail Emre Aygül</h3>
 
-<p><b>KairoMesh</b>'i geliştiriyorum. Şebeke çöktüğünde telefonlar Bluetooth ile birbirinin şifreli yardım çağrısını taşır;<br>internete ulaşan ilk telefon çağrıyı afet kurumuna teslim eder.</p>
+<p><b>Kairodyne Dynamics</b>'te altyapı çöktüğünde de çalışan teknolojiler geliştiriyorum.<br>İlk ürünümüz <b>KairoMesh</b>: şebeke yokken telefonlar Bluetooth ile birbirinin şifreli yardım çağrısını taşır,<br>internete ulaşan ilk telefon çağrıyı afet kurumuna teslim eder.</p>
 
 <p>
 <a href="https://kairodynedynamics.com"><b>kairodynedynamics.com</b></a> &nbsp;·&nbsp;
@@ -26,7 +26,7 @@
 <tr>
 <td width="50%" valign="top">
 <sub>ŞU AN</sub><br>
-<b>Araştırma prototipi</b><br><br>
+<b>KairoMesh: araştırma prototipi</b><br><br>
 Android uygulaması, iOS çekirdeği, kurum sunucusu ve paneli, deprem simülatörü hazır. Saha testi ve bağımsız güvenlik denetimi henüz yapılmadı.
 </td>
 <td width="50%" valign="top">
